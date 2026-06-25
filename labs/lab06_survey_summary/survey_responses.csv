@@ -1,0 +1,7 @@
+participant_id,department,satisfaction,uses_ai,comments
+P001,Education,5,Yes,Helpful for lesson planning
+P002,Business,4,No,Concerned about accuracy
+P003,Engineering,5,Yes,Useful for code examples
+P004,Arts,3,Yes,Good for brainstorming
+P005,Social Science,,No,Need more training
+P006,Education,4,yes,Saves time on summaries
